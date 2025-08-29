@@ -12,7 +12,7 @@ export interface Cv{
    
 }
 
-interface Experience{
+export interface Experience{
   title: string;
   description : string;
 }
